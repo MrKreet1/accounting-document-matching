@@ -1,4 +1,12 @@
+<div align="center">
+
 # ShingaDIP: сверка бухгалтерских операций с первичными документами
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Tesseract OCR](https://img.shields.io/badge/Tesseract_OCR-8250df?style=flat-square) ![LM Studio](https://img.shields.io/badge/LM_Studio-8250df?style=flat-square)
+
+[Как это работает](#как-это-работает) · [Что в репозитории](#что-в-репозитории) · [Установка и запуск](#установка-и-запуск) · [Результаты](#результаты) · [Ограничения](#ограничения)
+
+</div>
 
 Учебный прототип для проверки бухгалтерских операций. Программа сверяет таблицу операций с первичными документами, ищет отклонения по правилам и моделью Isolation Forest и ставит каждой операции риск-балл со статусом `OK`, `WARNING` или `RISK`. Работает локально, интерфейс сделан на Streamlit.
 
